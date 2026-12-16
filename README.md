@@ -10,6 +10,12 @@ Three from-scratch implementations (NumPy/Python), with sklearn used for support
 | `moderate.ipynb` | Clustering — K-Means on four flower measurements plus a petal-area proxy feature, k = 2 to 5 | `Iris.csv` |
 | `hard.ipynb` | Clustering — K-Means on scaled features vs. PCA (90% variance retained), plus a spending/income ratio feature, k = 2 to 6 over three seeds | `Mall_Customers.csv` |
 
+- Each notebook contains its own EDA (dimensions, types, missingness,
+  target analysis, univariate/bivariate plots, correlation heatmap),
+  preprocessing justification, and a short written interpretation of
+  findings and limitations, per the assignment's mandatory EDA and
+  evaluation requirements.
+
 ## Setup
 Required packages:
 ```
@@ -50,10 +56,3 @@ numpy pandas matplotlib seaborn scikit-learn
   retaining ≥ 90% variance, for k = 2 to 6.
 - Stability checked across three seeds via inertia/silhouette variation and
   the Adjusted Rand Index between seeds.
-
-  
-- Each notebook contains its own EDA (dimensions, types, missingness,
-  target analysis, univariate/bivariate plots, correlation heatmap),
-  preprocessing justification, and a short written interpretation of
-  findings and limitations, per the assignment's mandatory EDA and
-  evaluation requirements.
