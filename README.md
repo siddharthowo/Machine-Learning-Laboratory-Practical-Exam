@@ -1,4 +1,5 @@
-# Machine Learning Assignment — Roll Number Questions
+# Machine Learning Laboratory Practical 
+# Submitted by Siddharth Dey - 26201325
 
 Three from-scratch implementations (NumPy/Python), with sklearn used for supporting utilities and benchmarking.
 
