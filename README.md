@@ -7,7 +7,7 @@ Three from-scratch implementations (NumPy/Python), with sklearn used for support
 
 | Notebook | Task | Dataset |
 |---|---|---|
-| `easy.ipynb` | Classification — predict whether an ad is clicked, using logistic regression trained by gradient descent | `advertising_1.csv` |
+| `easy.ipynb` | Classification — predict whether an ad is clicked, using logistic regression trained by gradient descent | `advertising.csv` |
 | `moderate.ipynb` | Clustering — K-Means on four flower measurements plus a petal-area proxy feature, k = 2 to 5 | `Iris.csv` |
 | `hard.ipynb` | Clustering — K-Means on scaled features vs. PCA (90% variance retained), plus a spending/income ratio feature, k = 2 to 6 over three seeds | `Mall_Customers.csv` |
 
